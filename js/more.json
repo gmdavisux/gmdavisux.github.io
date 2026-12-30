@@ -4,42 +4,42 @@
         "url": "./"
     },
     {
-        "name": "Replenishing Suppliers",
+        "name": "Optimized supplier landing pages, tripling user adoption",
         "url": "?page=suppliers",
         "src": "images/coupa_landing_hero.png",
         "alt": "UI Showing Supplier Landing Page",
         "description": "Optimized supplier landing pages, tripling user adoption"
     },
     {
-        "name": "Increasing Success",
+        "name": "Cutting onboarding drop-off in half",
         "url": "?page=success",
         "src": "images/CoupaHero1.png",
         "alt": "UI Showing Email Forwarding",
-        "description": "Improving onboarding completion by more than 50%"
+        "description": "Cutting onboarding drop-off in half"
     },
     {
-        "name": "Best Laid Plans",
+        "name": "Pivoting from accounting tools to driving 8-14% increased revenue",
         "url": "?page=plans",
         "src": "images/BillingPlansOOUX.png",
         "alt": "UI Showing Billing Plans screen",
         "description": "Pivoting from accounting tools to driving 8-14% increased revenue"
     },
     {
-        "name": "Story Telling",
+        "name": "Increasing compliance adoption 18-24% at scale",
         "url": "?page=story",
         "src": "images/cc-bpc-hero.png",
         "alt": "Data Visualization of Complaince Trends",
         "description": "Increasing compliance adoption 18-24% at scale"
     },
     {
-        "name": "Peak Productivity",
+        "name": "Improving operator job satisfaction, to reduce burnout",
         "url": "?page=peak",
         "src": "images/marianas-home2.png",
         "alt": "UI Showing a Map as a Data Visualization",
-        "description": "Cutting burnout incidents by 40% and lifting retention"
+        "description": "Improving operator job satisfaction, to reduce burnout"
     },
     {
-        "name": "Simplified Install",
+        "name": "From 57 screens to 8 steps or less",
         "url": "?page=simplify",
         "src": "images/ka-install.png",
         "alt": "Installation workflow sketch",
